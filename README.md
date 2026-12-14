@@ -7,8 +7,7 @@
 <br>
 
 ### <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="30px"></picture> Acerca de mí
-
-* 🎓 **Estudiante de 3er Año en la Licenciatura en Sistemas de Información** en la Universidad de la Cuenca del Plata (UCP).
+* 🎓 **Técnico Universitario en Sistemas de Información**, cursando el 4to Año en la Licenciatura en Sistemas de Información en la Universidad de la Cuenca del Plata (UCP).
 * 🗣️ Tengo 21 años y muchísimas ganas de seguir creciendo en el mundo IT.
 ---
 
